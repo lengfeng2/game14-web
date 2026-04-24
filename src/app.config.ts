@@ -27,27 +27,19 @@ export default defineAppConfig({
     list: [
       {
         pagePath: 'pages/index/index',
-        text: '首页',
-        iconPath: 'assets/tabbar/home.png',
-        selectedIconPath: 'assets/tabbar/home-active.png'
+        text: '首页'
       },
       {
         pagePath: 'pages/menu/menu',
-        text: '菜单',
-        iconPath: 'assets/tabbar/menu.png',
-        selectedIconPath: 'assets/tabbar/menu-active.png'
+        text: '菜单'
       },
       {
         pagePath: 'pages/cart/cart',
-        text: '购物车',
-        iconPath: 'assets/tabbar/cart.png',
-        selectedIconPath: 'assets/tabbar/cart-active.png'
+        text: '购物车'
       },
       {
         pagePath: 'pages/profile/profile',
-        text: '我的',
-        iconPath: 'assets/tabbar/profile.png',
-        selectedIconPath: 'assets/tabbar/profile-active.png'
+        text: '我的'
       }
     ]
   }

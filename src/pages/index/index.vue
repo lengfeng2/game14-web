@@ -145,7 +145,7 @@ const newGoods = computed(() => {
 // 页面加载
 onMounted(() => {
   userStore.init()
-  goodsStore
+  goodsStore.init()
   cartStore.init()
 })
 
